@@ -1,29 +1,12 @@
 {
-  "at": "2026-12-04T01:49:28Z",
-  "commit": "1b4365fed446f20e293aa7a6cd1439ad594eaedb",
-  "runner": "GitHub Actions 1000000257",
+  "at": "2026-12-05T08:50:44Z",
+  "commit": "657f1fe3e6d495fecf6264e9f7b5a95ef9929b3f",
+  "runner": "GitHub Actions 1000000282",
   "broker": "https://github-token-broker.baobao2046.workers.dev",
   "agent": "ci-e2e-01",
   "hasKey": true,
-  "result": "success",
-  "runUrl": "https://github.com/nine-ai-2046-1/agent-playground/actions/runs/47246504617",
-  "claim": {
-    "prefix": "ghs_",
-    "len": 390,
-    "expires_at": "2026-12-04T02:48:19Z",
-    "permissions": {
-      "actions": "write",
-      "contents": "write",
-      "discussions": "write",
-      "issues": "write",
-      "metadata": "read",
-      "packages": "write",
-      "pages": "write",
-      "pull_requests": "write",
-      "repository_creation": "write",
-      "statuses": "write",
-      "workflows": "write"
-    }
-  },
+  "result": "failed",
+  "runUrl": "https://github.com/nine-ai-2046-1/agent-playground/actions/runs/47501147308",
+  "claim": null,
   "diag": null
 }
