@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-28T07:48:30Z",
-  "commit": "dcc03adbfdb1af87a50c86de4a4b12dceb890766",
-  "runner": "GitHub Actions 1000000408",
+  "at": "2026-12-29T07:55:19Z",
+  "commit": "44a555125937a9ba1827e4a020eab759e28bc611",
+  "runner": "GitHub Actions 1000000410",
   "broker": "https://github-token-broker.baobao2046.workers.dev",
   "agent": "ci-e2e-01",
   "hasKey": true,
   "result": "failed",
-  "runUrl": "https://github.com/nine-ai-2046-1/agent-playground/actions/runs/52250905312",
+  "runUrl": "https://github.com/nine-ai-2046-1/agent-playground/actions/runs/52476827287",
   "claim": null,
   "diag": null
 }
